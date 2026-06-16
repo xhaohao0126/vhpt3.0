@@ -5,9 +5,9 @@ from __future__ import annotations
 from dataclasses import dataclass
 
 DEFAULT_INPUT_GLOB = "output/CGO_sinograms/*.mat"
-DEFAULT_MODEL_DIR = "Step2_models/my_model_v2"
-DEFAULT_OUTPUT_DIR = "output/deblurred_sinograms/my_model_v2"
-DEFAULT_BACKUP_DIR = "Step2_models/my_model_v2_backup"
+DEFAULT_MODEL_DIR = "experiments/results/models/my_model_v2"
+DEFAULT_OUTPUT_DIR = "experiments/results/runs/deblurred_sinograms/my_model_v2"
+DEFAULT_BACKUP_DIR = "experiments/results/runs/backups/my_model_v2"
 DEFAULT_TRAINING_DATA_ROOT = "output/training_data_v2"
 DEFAULT_BATCH_SIZE = 16
 DEFAULT_EPOCHS = 80

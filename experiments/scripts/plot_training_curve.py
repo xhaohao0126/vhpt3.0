@@ -20,7 +20,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(description="Plot training curve from training_log.json")
     parser.add_argument(
         "--model-dir",
-        default="Step2_models/my_model_v2",
+        default="experiments/results/models/my_model_v2",
         help="Directory containing training_log.json",
     )
     parser.add_argument(
