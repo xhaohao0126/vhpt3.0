@@ -9,7 +9,7 @@ Status: in progress
 - [x] Document architecture boundaries for code, experiments, and thesis
 - [ ] Consolidate Step 2 training and inference scripts under the code area
 - [ ] Keep experiment outputs under `experiments/results/`
-- [ ] Generate or update training curves and evaluation summaries
+- [x] Generate or update training curves and evaluation summaries
 
 ## Thesis preparation
 

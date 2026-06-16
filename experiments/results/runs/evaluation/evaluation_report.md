@@ -20,7 +20,7 @@ Generated: 06-Jun-2026 13:29:36
 ## How to reproduce
 
 1. `matlab -batch "Step0_run_step1_batch"`
-2. `python Step2_runthis.py --model Step2_models/model_140224 --denormalize`
-3. `python Step2_runthis.py --model Step2_models/my_model --denormalize --output-dir output/deblurred_sinograms/my_model`
-4. `matlab -batch "Step3_run_batch('output/deblurred_sinograms/','both')"`
-5. `matlab -batch "Step3_run_batch('output/deblurred_sinograms/my_model/','both')"`
+2. `python code/step2/Step2_runthis.py --model experiments/results/models/model_140224 --denormalize`
+3. `python code/step2/Step2_runthis.py --model experiments/results/models/my_model_v2 --denormalize --output-dir experiments/results/runs/deblurred_sinograms/my_model_v2`
+4. `matlab -batch "Step3_run_batch('experiments/results/runs/deblurred_sinograms/','both')"`
+5. `matlab -batch "Step3_run_batch('experiments/results/runs/deblurred_sinograms/my_model_v2/','both')"`
