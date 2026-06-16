@@ -1,0 +1,14 @@
+my_master_project/
+├── .cursorrules           # 核心提示词（如上）
+├── docs/                  # 智能体的“记录系统”
+│   ├── ARCHITECTURE.md    # 详细记录 code/ 内部的模块调用关系
+│   └── PLANS.md           # 记录实验进度和论文写作进度（Agent 会自己看自己改）
+├── code/                  # 纯净的代码库
+│   ├── data_pipeline/
+│   └── models/
+├── experiments/           # 脏活累活和数据存放地
+│   ├── configs/
+│   └── results/
+└── thesis/                # 纯净的写作区
+    ├── chapters/
+    └── figures/           # 仅存放最终版图表

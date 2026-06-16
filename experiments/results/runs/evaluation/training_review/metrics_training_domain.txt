@@ -1,0 +1,9 @@
+phantom	MSE_my_model	MSE_author
+phantom_001	0.034242	0.070943
+phantom_006	0.062185	0.054418
+phantom_011	0.106428	0.119012
+phantom_016	0.029438	0.087879
+phantom_021	0.101697	0.105043
+phantom_026	0.110548	0.037957
+
+Average MSE: my_model=0.074090, author=0.079209
