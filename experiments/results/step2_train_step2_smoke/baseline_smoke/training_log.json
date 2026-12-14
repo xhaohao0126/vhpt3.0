@@ -1,0 +1,43 @@
+{
+  "config": {
+    "data_root": "output\\phase1_dataset_tiny",
+    "output_dir": "experiments\\results\\step2_train_step2_smoke",
+    "experiment_name": "baseline_smoke",
+    "use_physics_loss": false,
+    "epochs": 1,
+    "batch_size": 1,
+    "lr": 0.001,
+    "weight_decay": 0.0,
+    "alpha": 1.0,
+    "beta": 0.01,
+    "data_loss": "mse",
+    "physics_metric": "mse",
+    "image_size": 128,
+    "detector_count": 200,
+    "angle_count": 100,
+    "base_channels": 4,
+    "num_workers": 0,
+    "patience": 2,
+    "min_delta": 1e-06,
+    "seed": 20260622,
+    "device": "cpu",
+    "max_train_samples": 2,
+    "max_val_samples": 1,
+    "no_ramp_filter": false,
+    "effective_beta": 0.0
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.044094393029809,
+      "train_data_loss": 0.044094393029809,
+      "train_physics_loss": 0.11774402856826782,
+      "train_psnr": 13.556166311903864,
+      "val_loss": 0.03174479305744171,
+      "val_data_loss": 0.03174479305744171,
+      "val_physics_loss": 0.11949479579925537,
+      "val_psnr": 14.983274997222193
+    }
+  ],
+  "best_val_loss": 0.03174479305744171
+}

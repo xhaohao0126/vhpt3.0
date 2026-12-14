@@ -1,0 +1,5 @@
+Model,Split,Mean_PSNR,Mean_SSIM,Delta
+Baseline,ID,12.6968,0.3909,0.00%
+Baseline,OOD,13.4588,0.3956,0.00%
+Ours,ID,12.8946,0.4072,PSNR +1.56%; SSIM +4.17%
+Ours,OOD,13.3888,0.3948,PSNR -0.52%; SSIM -0.19%

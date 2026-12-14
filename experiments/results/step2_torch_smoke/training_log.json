@@ -1,0 +1,35 @@
+{
+  "args": {
+    "data_root": "output\\phase1_dataset_tiny",
+    "output_dir": "experiments\\results\\step2_torch_smoke",
+    "epochs": 2,
+    "batch_size": 1,
+    "lr": 0.001,
+    "alpha": 1.0,
+    "beta": 0.01,
+    "physics_metric": "mse",
+    "image_size": 128,
+    "detector_count": 200,
+    "angle_count": 100,
+    "base_channels": 4,
+    "seed": 20260622,
+    "device": "cpu",
+    "max_train_samples": 2,
+    "smoke_overfit": true,
+    "no_ramp_filter": false
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "total_loss": 0.04489726573228836,
+      "data_loss": 0.04370934143662453,
+      "physics_loss": 0.11879244819283485
+    },
+    {
+      "epoch": 2,
+      "total_loss": 0.036934319883584976,
+      "data_loss": 0.035844650119543076,
+      "physics_loss": 0.10896695777773857
+    }
+  ]
+}

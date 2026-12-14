@@ -42,3 +42,109 @@ The EIT data for the 3 targets used in the paper, along with the calibration set
 2. Run the Python file `Step2_runthis.py` to deblur the sinogram which was output in Step 1. The deblurred sinogram is saved as a `.mat` file in the output directory. The proper use of these files requires the following dependencies: Python `3.10`, `tensorflow 2.11.0`, `scipy 1.10.0`, `opencv-python 4.7.0.68`, `numpy 1.24.2`.
 
 3. Finally, run the file `Step3_runthis.m` to reconstruct a conductivity image from the deblurred sinogram using Total Variation regularization. The final reconstruction is saved to `output/reconsructions`.
+
+## Step 2 dataset generation and validation
+
+The Step 2 dataset generation script is located at `code/step2/generate_dataset.py`. It writes `.mat` files with three core keys:
+
+- `mu`: ground-truth physical image
+- `sino_clean`: clean sinogram
+- `sino_blur`: degraded / blurred sinogram
+
+### 1. Run the smoke overfit test with 5 samples
+
+Use this command to quickly verify that the data pipeline and a tiny model can overfit a very small dataset. The smoke check requires the final MSE to be below `2e-3`.
+
+```bash
+python code/step2/generate_dataset.py --output-dir output/phase1_smoke --smoke-overfit --skip-full --smoke-epochs 250
+```
+
+If `make` is available, the equivalent target is:
+
+```bash
+make smoke
+```
+
+### 2. Generate the full fixed-split dataset
+
+This command first runs the smoke overfit check and then generates the fixed split:
+
+```bash
+python code/step2/generate_dataset.py --output-dir output/phase1_dataset --smoke-overfit
+```
+
+Equivalent `make` target:
+
+```bash
+make dataset
+```
+
+The generated dataset contains:
+
+```text
+output/phase1_dataset/
+  train/      800 samples
+  val/        100 samples
+  test_ID/    100 samples
+  test_OOD/    50 samples
+  manifest.json
+```
+
+### 3. Generate OOD cases with public shape sources
+
+Place public shape images under `data/public_shapes`, then run:
+
+```bash
+python code/step2/generate_dataset.py --output-dir output/phase1_dataset --public-dir data/public_shapes --smoke-overfit
+```
+
+Equivalent `make` target:
+
+```bash
+make dataset-public
+```
+
+If no supported public images are found, the script falls back to procedurally generated extreme OOD geometries.
+
+## Step 2 physics-informed PyTorch training
+
+Phase 2 adds a PyTorch composite loss module at `code/physics/torch_fbp_loss.py`. The loss combines sinogram-domain supervision with a differentiable FBP-to-ground-truth term:
+
+```text
+total_loss = alpha * data_loss(sino_pred, sino_clean)
+           + beta  * physics_loss(FBP(sino_pred), mu)
+```
+
+The module provides:
+
+- `DifferentiableFBP`: a differentiable FBP-like reconstruction proxy based on `torch.nn.functional.grid_sample`
+- `SSIMLoss`: single-channel differentiable SSIM loss
+- `CompositePhysicsLoss`: weighted data + physics loss for Step 2 training
+
+A PyTorch training/sanity script is available at `code/step2/train_step2_torch.py`. It reads the Phase 1 `.mat` format and expects tensors in the following layouts:
+
+```text
+sino_blur:  (B, 1, 200, 100)
+sino_clean: (B, 1, 200, 100)
+mu:         (B, 1, 128, 128)
+```
+
+### Run a tiny physics-informed training sanity check
+
+The following command uses the tiny generated split and verifies that the PyTorch training loop, differentiable FBP branch, and composite loss can run end-to-end:
+
+```bash
+python code/step2/train_step2_torch.py --data-root output/phase1_dataset_tiny --output-dir experiments/results/step2_torch_smoke --smoke-overfit --epochs 3 --batch-size 2 --base-channels 4 --beta 0.01 --physics-metric mse
+```
+
+Expected output includes a shape check and decreasing total/data losses, for example:
+
+```text
+Shape check:
+  sino_blur  (2, 1, 200, 100)
+  sino_clean (2, 1, 200, 100)
+  mu         (2, 1, 128, 128)
+Epoch 001/3 ...
+```
+
+For initial experiments, keep `alpha=1.0` and start with a small physics weight such as `beta=0.01`. Then sweep `beta` over `0.0`, `0.01`, `0.05`, and `0.1` to compare pure data supervision against physics-informed optimization.

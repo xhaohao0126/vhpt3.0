@@ -1,0 +1,41 @@
+{
+  "config": {
+    "seed": 20260622,
+    "image_size": 128,
+    "detector_count": 200,
+    "angle_count": 100,
+    "mu_background": 0.02,
+    "mu_min": 0.0,
+    "mu_max": 1.0,
+    "gaussian_noise_range": [
+      0.002,
+      0.015
+    ],
+    "poisson_peak_range": [
+      2000.0,
+      20000.0
+    ],
+    "blur_sigma_detector_range": [
+      0.8,
+      2.5
+    ],
+    "blur_sigma_angle_range": [
+      0.2,
+      1.2
+    ],
+    "baseline_drift_range": [
+      0.0,
+      0.03
+    ]
+  },
+  "splits": {
+    "smoke": [
+      "smoke/case_001/case_001.mat",
+      "smoke/case_002/case_002.mat",
+      "smoke/case_003/case_003.mat",
+      "smoke/case_004/case_004.mat",
+      "smoke/case_005/case_005.mat"
+    ]
+  },
+  "public_images_loaded": 0
+}

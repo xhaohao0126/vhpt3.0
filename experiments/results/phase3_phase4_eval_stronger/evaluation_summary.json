@@ -1,0 +1,1520 @@
+{
+  "args": {
+    "model_pth": "experiments\\results\\step2_torch_stronger\\step2_torch_model.pt",
+    "test_root": "output\\phase1_dataset",
+    "output_dir": "experiments\\results\\phase3_phase4_eval_stronger",
+    "splits": [
+      "ID",
+      "OOD",
+      "Real"
+    ],
+    "image_size": 128,
+    "detector_count": 200,
+    "angle_count": 100,
+    "base_channels": 16,
+    "device": "cuda",
+    "no_ramp_filter": false
+  },
+  "records": [
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_001\\case_001.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_001",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.079315084575509,
+      "old_recon_ssim": 0.2509075999259949,
+      "new_recon_psnr": 11.235223080305834,
+      "new_recon_ssim": 0.35412776470184326,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_002\\case_002.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_002",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.080693749227718,
+      "old_recon_ssim": 0.4732546806335449,
+      "new_recon_psnr": 14.839345672562658,
+      "new_recon_ssim": 0.5614814162254333,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_003\\case_003.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_003",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.180302461216943,
+      "old_recon_ssim": 0.2810913324356079,
+      "new_recon_psnr": 14.04880608994436,
+      "new_recon_ssim": 0.455704927444458,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_004\\case_004.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_004",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.228349217720377,
+      "old_recon_ssim": 0.14702439308166504,
+      "new_recon_psnr": 11.65837703318764,
+      "new_recon_ssim": 0.2715301513671875,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_005\\case_005.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_005",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.566242431807328,
+      "old_recon_ssim": 0.32710033655166626,
+      "new_recon_psnr": 14.777548486274927,
+      "new_recon_ssim": 0.4811899662017822,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_006\\case_006.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_006",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.493543731592348,
+      "old_recon_ssim": 0.28490781784057617,
+      "new_recon_psnr": 12.198859756122326,
+      "new_recon_ssim": 0.38451969623565674,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_007\\case_007.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_007",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.996306480864318,
+      "old_recon_ssim": 0.14393746852874756,
+      "new_recon_psnr": 15.032798148862367,
+      "new_recon_ssim": 0.23836445808410645,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_008\\case_008.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_008",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.465364105106152,
+      "old_recon_ssim": 0.30341875553131104,
+      "new_recon_psnr": 14.492255453005345,
+      "new_recon_ssim": 0.47159624099731445,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_009\\case_009.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_009",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.088832967975813,
+      "old_recon_ssim": 0.19452548027038574,
+      "new_recon_psnr": 14.912583014063527,
+      "new_recon_ssim": 0.3477475643157959,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_010\\case_010.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_010",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.431131273270891,
+      "old_recon_ssim": 0.29970383644104004,
+      "new_recon_psnr": 12.718706279416551,
+      "new_recon_ssim": 0.4052402377128601,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_011\\case_011.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_011",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.647483236327872,
+      "old_recon_ssim": 0.27885425090789795,
+      "new_recon_psnr": 12.938886824894844,
+      "new_recon_ssim": 0.4371206760406494,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_012\\case_012.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_012",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.573455049420726,
+      "old_recon_ssim": 0.21517908573150635,
+      "new_recon_psnr": 11.94450675156698,
+      "new_recon_ssim": 0.3536524176597595,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_013\\case_013.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_013",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.552047290509798,
+      "old_recon_ssim": 0.2206737995147705,
+      "new_recon_psnr": 10.998523623154552,
+      "new_recon_ssim": 0.3549109697341919,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_014\\case_014.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_014",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.722518989236992,
+      "old_recon_ssim": 0.19766587018966675,
+      "new_recon_psnr": 10.544993377617281,
+      "new_recon_ssim": 0.29573190212249756,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_015\\case_015.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_015",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.663683798731402,
+      "old_recon_ssim": 0.3911687731742859,
+      "new_recon_psnr": 12.106690029256605,
+      "new_recon_ssim": 0.45542824268341064,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_016\\case_016.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_016",
+      "has_ground_truth": true,
+      "old_recon_psnr": 14.555884996408126,
+      "old_recon_ssim": 0.37858521938323975,
+      "new_recon_psnr": 16.449342278532882,
+      "new_recon_ssim": 0.5441106557846069,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_017\\case_017.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_017",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.77575769802529,
+      "old_recon_ssim": 0.29680776596069336,
+      "new_recon_psnr": 14.834763837726094,
+      "new_recon_ssim": 0.5211148858070374,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_018\\case_018.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_018",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.75949195248149,
+      "old_recon_ssim": 0.20017004013061523,
+      "new_recon_psnr": 11.758092841607654,
+      "new_recon_ssim": 0.2947239279747009,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_019\\case_019.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_019",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.389787704416193,
+      "old_recon_ssim": 0.40794873237609863,
+      "new_recon_psnr": 16.284669363316567,
+      "new_recon_ssim": 0.5407122373580933,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_020\\case_020.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_020",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.61661571254221,
+      "old_recon_ssim": 0.18161606788635254,
+      "new_recon_psnr": 11.284966108669467,
+      "new_recon_ssim": 0.2535134553909302,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_021\\case_021.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_021",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.439036858018651,
+      "old_recon_ssim": 0.284271240234375,
+      "new_recon_psnr": 12.147362857559925,
+      "new_recon_ssim": 0.38316524028778076,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_022\\case_022.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_022",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.607920237181755,
+      "old_recon_ssim": 0.3439537286758423,
+      "new_recon_psnr": 13.620752578590427,
+      "new_recon_ssim": 0.4636847972869873,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_023\\case_023.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_023",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.084162996584238,
+      "old_recon_ssim": 0.2709854245185852,
+      "new_recon_psnr": 11.382494588464487,
+      "new_recon_ssim": 0.36169523000717163,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_024\\case_024.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_024",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.563175710027842,
+      "old_recon_ssim": 0.2406558394432068,
+      "new_recon_psnr": 12.303237128215297,
+      "new_recon_ssim": 0.33328163623809814,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_025\\case_025.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_025",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.305010580631976,
+      "old_recon_ssim": 0.23445439338684082,
+      "new_recon_psnr": 14.223077772600998,
+      "new_recon_ssim": 0.45238322019577026,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_026\\case_026.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_026",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.726067202547798,
+      "old_recon_ssim": 0.16540217399597168,
+      "new_recon_psnr": 13.892159209486367,
+      "new_recon_ssim": 0.25248509645462036,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_027\\case_027.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_027",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.18033137396823,
+      "old_recon_ssim": 0.303149938583374,
+      "new_recon_psnr": 13.033070211203302,
+      "new_recon_ssim": 0.45640695095062256,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_028\\case_028.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_028",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.665791661996453,
+      "old_recon_ssim": 0.3721381425857544,
+      "new_recon_psnr": 14.009739916587387,
+      "new_recon_ssim": 0.49959444999694824,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_029\\case_029.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_029",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.712002253244082,
+      "old_recon_ssim": 0.15163803100585938,
+      "new_recon_psnr": 14.398226128584174,
+      "new_recon_ssim": 0.28657448291778564,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_030\\case_030.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_030",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.056451379633119,
+      "old_recon_ssim": 0.3560769557952881,
+      "new_recon_psnr": 12.223325300281523,
+      "new_recon_ssim": 0.470922589302063,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_031\\case_031.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_031",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.59190611180404,
+      "old_recon_ssim": 0.3074091672897339,
+      "new_recon_psnr": 11.764862093105782,
+      "new_recon_ssim": 0.3927372694015503,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_032\\case_032.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_032",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.126998469512959,
+      "old_recon_ssim": 0.33910906314849854,
+      "new_recon_psnr": 13.218476196832105,
+      "new_recon_ssim": 0.4461251497268677,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_033\\case_033.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_033",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.52771702924933,
+      "old_recon_ssim": 0.20455116033554077,
+      "new_recon_psnr": 12.722548403909071,
+      "new_recon_ssim": 0.2971627712249756,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_034\\case_034.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_034",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.144882003559896,
+      "old_recon_ssim": 0.19259655475616455,
+      "new_recon_psnr": 11.289492276642823,
+      "new_recon_ssim": 0.2847696542739868,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_035\\case_035.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_035",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.619583484862414,
+      "old_recon_ssim": 0.1561882495880127,
+      "new_recon_psnr": 13.051594421680514,
+      "new_recon_ssim": 0.2604832053184509,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_036\\case_036.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_036",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.720753278058856,
+      "old_recon_ssim": 0.32410871982574463,
+      "new_recon_psnr": 12.542820087445925,
+      "new_recon_ssim": 0.4006037712097168,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_037\\case_037.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_037",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.874534753206946,
+      "old_recon_ssim": 0.34722769260406494,
+      "new_recon_psnr": 12.858787592030419,
+      "new_recon_ssim": 0.4502785801887512,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_038\\case_038.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_038",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.555843798187222,
+      "old_recon_ssim": 0.32158029079437256,
+      "new_recon_psnr": 12.93788525842061,
+      "new_recon_ssim": 0.37749671936035156,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_039\\case_039.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_039",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.245700750498868,
+      "old_recon_ssim": 0.25440943241119385,
+      "new_recon_psnr": 11.461430109690973,
+      "new_recon_ssim": 0.3310612440109253,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_040\\case_040.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_040",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.468185332390544,
+      "old_recon_ssim": 0.40478020906448364,
+      "new_recon_psnr": 14.499382828244265,
+      "new_recon_ssim": 0.5100808143615723,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_041\\case_041.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_041",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.356636597256632,
+      "old_recon_ssim": 0.2975982427597046,
+      "new_recon_psnr": 13.010240678176913,
+      "new_recon_ssim": 0.4451025128364563,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_042\\case_042.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_042",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.232107298983477,
+      "old_recon_ssim": 0.2949116826057434,
+      "new_recon_psnr": 11.243744268780722,
+      "new_recon_ssim": 0.4223989248275757,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_043\\case_043.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_043",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.741678869484119,
+      "old_recon_ssim": 0.2757244110107422,
+      "new_recon_psnr": 12.751159665584943,
+      "new_recon_ssim": 0.3630366921424866,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_044\\case_044.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_044",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.071432096898224,
+      "old_recon_ssim": 0.31893646717071533,
+      "new_recon_psnr": 12.515860650526648,
+      "new_recon_ssim": 0.43170714378356934,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_045\\case_045.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_045",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.7982281158513,
+      "old_recon_ssim": 0.34359002113342285,
+      "new_recon_psnr": 11.539283511220955,
+      "new_recon_ssim": 0.42349886894226074,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_046\\case_046.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_046",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.237596623307603,
+      "old_recon_ssim": 0.30329662561416626,
+      "new_recon_psnr": 13.572342514699837,
+      "new_recon_ssim": 0.4188653230667114,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_047\\case_047.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_047",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.517379964413966,
+      "old_recon_ssim": 0.35742998123168945,
+      "new_recon_psnr": 13.698618462930895,
+      "new_recon_ssim": 0.45378977060317993,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_048\\case_048.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_048",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.73122537432797,
+      "old_recon_ssim": 0.26667797565460205,
+      "new_recon_psnr": 13.696006554621977,
+      "new_recon_ssim": 0.43108129501342773,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_049\\case_049.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_049",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.122236658002715,
+      "old_recon_ssim": 0.31032395362854004,
+      "new_recon_psnr": 11.244222563679065,
+      "new_recon_ssim": 0.4139247536659241,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_050\\case_050.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_050",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.275209941104944,
+      "old_recon_ssim": 0.26282626390457153,
+      "new_recon_psnr": 11.891933028702486,
+      "new_recon_ssim": 0.3499643802642822,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_051\\case_051.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_051",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.139836639196623,
+      "old_recon_ssim": 0.43379926681518555,
+      "new_recon_psnr": 14.93240272029169,
+      "new_recon_ssim": 0.5573573708534241,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_052\\case_052.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_052",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.279994448720075,
+      "old_recon_ssim": 0.38819873332977295,
+      "new_recon_psnr": 14.440023242980676,
+      "new_recon_ssim": 0.5169985890388489,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_053\\case_053.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_053",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.885466230015972,
+      "old_recon_ssim": 0.3785110116004944,
+      "new_recon_psnr": 12.319348234835996,
+      "new_recon_ssim": 0.430661141872406,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_054\\case_054.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_054",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.680493029713483,
+      "old_recon_ssim": 0.44170862436294556,
+      "new_recon_psnr": 12.596856164090404,
+      "new_recon_ssim": 0.5000222325325012,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_055\\case_055.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_055",
+      "has_ground_truth": true,
+      "old_recon_psnr": 7.755802705458244,
+      "old_recon_ssim": 0.22254711389541626,
+      "new_recon_psnr": 8.686588852704576,
+      "new_recon_ssim": 0.2567083239555359,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_056\\case_056.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_056",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.446118572156728,
+      "old_recon_ssim": 0.4234878420829773,
+      "new_recon_psnr": 13.928083092323183,
+      "new_recon_ssim": 0.5348371267318726,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_057\\case_057.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_057",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.196375982821309,
+      "old_recon_ssim": 0.2327669858932495,
+      "new_recon_psnr": 11.600423814127108,
+      "new_recon_ssim": 0.3131810426712036,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_058\\case_058.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_058",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.4681574230092,
+      "old_recon_ssim": 0.2613281011581421,
+      "new_recon_psnr": 10.883480931287316,
+      "new_recon_ssim": 0.3534802198410034,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_059\\case_059.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_059",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.363447672348292,
+      "old_recon_ssim": 0.39851438999176025,
+      "new_recon_psnr": 14.892631232001783,
+      "new_recon_ssim": 0.504452109336853,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_060\\case_060.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_060",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.271654739748762,
+      "old_recon_ssim": 0.2568178176879883,
+      "new_recon_psnr": 11.517943063914613,
+      "new_recon_ssim": 0.3687469959259033,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_061\\case_061.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_061",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.338679482978833,
+      "old_recon_ssim": 0.1722518801689148,
+      "new_recon_psnr": 11.226006186775512,
+      "new_recon_ssim": 0.2980184555053711,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_062\\case_062.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_062",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.836623390176296,
+      "old_recon_ssim": 0.4224531054496765,
+      "new_recon_psnr": 13.5165557875973,
+      "new_recon_ssim": 0.5137397646903992,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_063\\case_063.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_063",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.911280611504871,
+      "old_recon_ssim": 0.392056941986084,
+      "new_recon_psnr": 14.059851348322592,
+      "new_recon_ssim": 0.47464215755462646,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_064\\case_064.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_064",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.415222520060489,
+      "old_recon_ssim": 0.35816752910614014,
+      "new_recon_psnr": 15.220706785637798,
+      "new_recon_ssim": 0.4895026683807373,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_065\\case_065.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_065",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.435349991133588,
+      "old_recon_ssim": 0.3135286569595337,
+      "new_recon_psnr": 13.304019290623238,
+      "new_recon_ssim": 0.41011369228363037,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_066\\case_066.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_066",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.800910895445922,
+      "old_recon_ssim": 0.24664032459259033,
+      "new_recon_psnr": 12.45713076619198,
+      "new_recon_ssim": 0.3793121576309204,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_067\\case_067.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_067",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.209087267187146,
+      "old_recon_ssim": 0.25939083099365234,
+      "new_recon_psnr": 11.388941842061914,
+      "new_recon_ssim": 0.3832501769065857,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_068\\case_068.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_068",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.054464679247673,
+      "old_recon_ssim": 0.24802249670028687,
+      "new_recon_psnr": 12.277684880004161,
+      "new_recon_ssim": 0.3576775789260864,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_069\\case_069.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_069",
+      "has_ground_truth": true,
+      "old_recon_psnr": 14.72648725116553,
+      "old_recon_ssim": 0.38916146755218506,
+      "new_recon_psnr": 15.781804432619271,
+      "new_recon_ssim": 0.4961586594581604,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_070\\case_070.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_070",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.104576370207646,
+      "old_recon_ssim": 0.24083030223846436,
+      "new_recon_psnr": 11.637017399378607,
+      "new_recon_ssim": 0.3285813331604004,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_071\\case_071.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_071",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.624837137373317,
+      "old_recon_ssim": 0.25459468364715576,
+      "new_recon_psnr": 11.108375161724213,
+      "new_recon_ssim": 0.37288475036621094,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_072\\case_072.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_072",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.155527706238,
+      "old_recon_ssim": 0.3556363582611084,
+      "new_recon_psnr": 13.423480353406221,
+      "new_recon_ssim": 0.49535882472991943,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_073\\case_073.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_073",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.910532422970064,
+      "old_recon_ssim": 0.25848209857940674,
+      "new_recon_psnr": 12.11002115381401,
+      "new_recon_ssim": 0.33374589681625366,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_074\\case_074.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_074",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.096113420591799,
+      "old_recon_ssim": 0.3385874032974243,
+      "new_recon_psnr": 14.241278155589207,
+      "new_recon_ssim": 0.49714791774749756,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_075\\case_075.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_075",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.22344100410607,
+      "old_recon_ssim": 0.20749205350875854,
+      "new_recon_psnr": 12.560256304782877,
+      "new_recon_ssim": 0.34232425689697266,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_076\\case_076.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_076",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.416563784424737,
+      "old_recon_ssim": 0.2155410647392273,
+      "new_recon_psnr": 11.880821191823792,
+      "new_recon_ssim": 0.30969059467315674,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_077\\case_077.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_077",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.249038197097427,
+      "old_recon_ssim": 0.2819318175315857,
+      "new_recon_psnr": 11.437651520043593,
+      "new_recon_ssim": 0.37218713760375977,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_078\\case_078.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_078",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.030470612508827,
+      "old_recon_ssim": 0.30626076459884644,
+      "new_recon_psnr": 14.776097322179744,
+      "new_recon_ssim": 0.3921900987625122,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_079\\case_079.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_079",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.937047166250467,
+      "old_recon_ssim": 0.2607814073562622,
+      "new_recon_psnr": 10.867449373668537,
+      "new_recon_ssim": 0.3619346618652344,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_080\\case_080.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_080",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.065209037332238,
+      "old_recon_ssim": 0.3484649658203125,
+      "new_recon_psnr": 14.323827155665905,
+      "new_recon_ssim": 0.5267465114593506,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_081\\case_081.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_081",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.184934235306716,
+      "old_recon_ssim": 0.27039647102355957,
+      "new_recon_psnr": 13.946766027009003,
+      "new_recon_ssim": 0.44991636276245117,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_082\\case_082.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_082",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.19686277936299,
+      "old_recon_ssim": 0.3112178444862366,
+      "new_recon_psnr": 12.088510024331438,
+      "new_recon_ssim": 0.4122229218482971,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_083\\case_083.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_083",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.267197685305394,
+      "old_recon_ssim": 0.2432805299758911,
+      "new_recon_psnr": 11.821161336171865,
+      "new_recon_ssim": 0.3359689712524414,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_084\\case_084.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_084",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.833712300031316,
+      "old_recon_ssim": 0.2706536054611206,
+      "new_recon_psnr": 16.53343097375901,
+      "new_recon_ssim": 0.4888432025909424,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_085\\case_085.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_085",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.398846466272927,
+      "old_recon_ssim": 0.2973005771636963,
+      "new_recon_psnr": 12.869898607602664,
+      "new_recon_ssim": 0.4203339219093323,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_086\\case_086.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_086",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.829464910221976,
+      "old_recon_ssim": 0.31117868423461914,
+      "new_recon_psnr": 11.143630922023828,
+      "new_recon_ssim": 0.37002670764923096,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_087\\case_087.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_087",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.69574259541185,
+      "old_recon_ssim": 0.30083703994750977,
+      "new_recon_psnr": 13.243226203673007,
+      "new_recon_ssim": 0.45861589908599854,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_088\\case_088.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_088",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.992883390921733,
+      "old_recon_ssim": 0.28608500957489014,
+      "new_recon_psnr": 9.780856808459689,
+      "new_recon_ssim": 0.3760474920272827,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_089\\case_089.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_089",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.365378542195366,
+      "old_recon_ssim": 0.409294068813324,
+      "new_recon_psnr": 14.058909136345171,
+      "new_recon_ssim": 0.49355512857437134,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_090\\case_090.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_090",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.793490397995384,
+      "old_recon_ssim": 0.32721084356307983,
+      "new_recon_psnr": 14.393283919272085,
+      "new_recon_ssim": 0.4962765574455261,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_091\\case_091.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_091",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.000798816931177,
+      "old_recon_ssim": 0.44617557525634766,
+      "new_recon_psnr": 13.805497549832722,
+      "new_recon_ssim": 0.4947103261947632,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_092\\case_092.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_092",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.798339524961637,
+      "old_recon_ssim": 0.30869436264038086,
+      "new_recon_psnr": 11.98815189041656,
+      "new_recon_ssim": 0.42392468452453613,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_093\\case_093.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_093",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.405274690055476,
+      "old_recon_ssim": 0.21707844734191895,
+      "new_recon_psnr": 12.180805448701113,
+      "new_recon_ssim": 0.2827102541923523,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_094\\case_094.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_094",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.659396717648926,
+      "old_recon_ssim": 0.3402419090270996,
+      "new_recon_psnr": 13.660057383689171,
+      "new_recon_ssim": 0.42455559968948364,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_095\\case_095.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_095",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.169434221610445,
+      "old_recon_ssim": 0.23923206329345703,
+      "new_recon_psnr": 11.883706077598983,
+      "new_recon_ssim": 0.31617993116378784,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_096\\case_096.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_096",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.442874837989605,
+      "old_recon_ssim": 0.33373284339904785,
+      "new_recon_psnr": 12.701644453328507,
+      "new_recon_ssim": 0.4484670162200928,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_097\\case_097.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_097",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.316339264524215,
+      "old_recon_ssim": 0.2732875347137451,
+      "new_recon_psnr": 11.00313577720617,
+      "new_recon_ssim": 0.4051845073699951,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_098\\case_098.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_098",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.131623502724405,
+      "old_recon_ssim": 0.3429691195487976,
+      "new_recon_psnr": 15.13171686935082,
+      "new_recon_ssim": 0.5271362662315369,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_099\\case_099.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_099",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.500059100253008,
+      "old_recon_ssim": 0.19651901721954346,
+      "new_recon_psnr": 9.697959313387836,
+      "new_recon_ssim": 0.2701294422149658,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_ID\\case_100\\case_100.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\ID\\case_100",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.645302164335305,
+      "old_recon_ssim": 0.3518304228782654,
+      "new_recon_psnr": 16.330179563627855,
+      "new_recon_ssim": 0.46513283252716064,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_001\\case_001.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_001",
+      "has_ground_truth": true,
+      "old_recon_psnr": 15.359165923944666,
+      "old_recon_ssim": 0.27518391609191895,
+      "new_recon_psnr": 16.348798240356405,
+      "new_recon_ssim": 0.4781166911125183,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_002\\case_002.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_002",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.36760514151662,
+      "old_recon_ssim": 0.20954322814941406,
+      "new_recon_psnr": 13.51491308019237,
+      "new_recon_ssim": 0.41046082973480225,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_003\\case_003.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_003",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.11657802162876,
+      "old_recon_ssim": 0.29825907945632935,
+      "new_recon_psnr": 13.060046629431879,
+      "new_recon_ssim": 0.40669822692871094,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_004\\case_004.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_004",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.496806075416842,
+      "old_recon_ssim": 0.1996721625328064,
+      "new_recon_psnr": 14.416509743208776,
+      "new_recon_ssim": 0.4238607883453369,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_005\\case_005.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_005",
+      "has_ground_truth": true,
+      "old_recon_psnr": 14.609936145726152,
+      "old_recon_ssim": 0.20127391815185547,
+      "new_recon_psnr": 16.303104934930662,
+      "new_recon_ssim": 0.4571796655654907,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_006\\case_006.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_006",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.948108579174596,
+      "old_recon_ssim": 0.19385236501693726,
+      "new_recon_psnr": 11.857249541778678,
+      "new_recon_ssim": 0.34923863410949707,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_007\\case_007.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_007",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.371466900951953,
+      "old_recon_ssim": 0.1309272050857544,
+      "new_recon_psnr": 9.779965323715953,
+      "new_recon_ssim": 0.22023236751556396,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_008\\case_008.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_008",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.48778291800659,
+      "old_recon_ssim": 0.20216399431228638,
+      "new_recon_psnr": 14.449460618950937,
+      "new_recon_ssim": 0.45656049251556396,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_009\\case_009.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_009",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.94835917474292,
+      "old_recon_ssim": 0.250784695148468,
+      "new_recon_psnr": 14.814508629068916,
+      "new_recon_ssim": 0.42735034227371216,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_010\\case_010.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_010",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.34122534146893,
+      "old_recon_ssim": 0.23571360111236572,
+      "new_recon_psnr": 14.30347583610845,
+      "new_recon_ssim": 0.40369927883148193,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_011\\case_011.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_011",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.31222040800272,
+      "old_recon_ssim": 0.19111168384552002,
+      "new_recon_psnr": 12.316233526010995,
+      "new_recon_ssim": 0.38149428367614746,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_012\\case_012.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_012",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.501923041487787,
+      "old_recon_ssim": 0.24538111686706543,
+      "new_recon_psnr": 12.987060602596802,
+      "new_recon_ssim": 0.39886152744293213,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_013\\case_013.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_013",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.486972515723389,
+      "old_recon_ssim": 0.2129988670349121,
+      "new_recon_psnr": 13.25145668365052,
+      "new_recon_ssim": 0.38961780071258545,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_014\\case_014.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_014",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.863527690400014,
+      "old_recon_ssim": 0.21407300233840942,
+      "new_recon_psnr": 12.076474614533526,
+      "new_recon_ssim": 0.3797377347946167,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_015\\case_015.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_015",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.421653329486295,
+      "old_recon_ssim": 0.27117419242858887,
+      "new_recon_psnr": 13.90605269450094,
+      "new_recon_ssim": 0.4174017906188965,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_016\\case_016.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_016",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.656385171731545,
+      "old_recon_ssim": 0.2873297929763794,
+      "new_recon_psnr": 13.771764246459334,
+      "new_recon_ssim": 0.4835071563720703,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_017\\case_017.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_017",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.451815894975228,
+      "old_recon_ssim": 0.17656821012496948,
+      "new_recon_psnr": 13.024327802325203,
+      "new_recon_ssim": 0.32746952772140503,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_018\\case_018.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_018",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.43814697126249,
+      "old_recon_ssim": 0.32801520824432373,
+      "new_recon_psnr": 10.934523533517147,
+      "new_recon_ssim": 0.4430265426635742,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_019\\case_019.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_019",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.911161984805045,
+      "old_recon_ssim": 0.1304808259010315,
+      "new_recon_psnr": 12.364222799146061,
+      "new_recon_ssim": 0.2917720675468445,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_020\\case_020.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_020",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.252821461705123,
+      "old_recon_ssim": 0.21884071826934814,
+      "new_recon_psnr": 12.060686689844058,
+      "new_recon_ssim": 0.3845832347869873,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_021\\case_021.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_021",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.39929070552318,
+      "old_recon_ssim": 0.2257097363471985,
+      "new_recon_psnr": 13.203959262463375,
+      "new_recon_ssim": 0.40117621421813965,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_022\\case_022.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_022",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.961620772808596,
+      "old_recon_ssim": 0.1722220778465271,
+      "new_recon_psnr": 13.435717829091212,
+      "new_recon_ssim": 0.39185309410095215,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_023\\case_023.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_023",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.782802413387243,
+      "old_recon_ssim": 0.21791481971740723,
+      "new_recon_psnr": 13.110073466093263,
+      "new_recon_ssim": 0.3910949230194092,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_024\\case_024.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_024",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.498446975813103,
+      "old_recon_ssim": 0.2296430468559265,
+      "new_recon_psnr": 11.349833269860216,
+      "new_recon_ssim": 0.32493042945861816,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_025\\case_025.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_025",
+      "has_ground_truth": true,
+      "old_recon_psnr": 14.328474811492937,
+      "old_recon_ssim": 0.18564444780349731,
+      "new_recon_psnr": 15.697758922563828,
+      "new_recon_ssim": 0.34534740447998047,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_026\\case_026.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_026",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.075197996171394,
+      "old_recon_ssim": 0.28055042028427124,
+      "new_recon_psnr": 14.956492068222996,
+      "new_recon_ssim": 0.4918466806411743,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_027\\case_027.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_027",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.447312474116794,
+      "old_recon_ssim": 0.23082566261291504,
+      "new_recon_psnr": 14.30537374488013,
+      "new_recon_ssim": 0.40787094831466675,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_028\\case_028.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_028",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.832379436036415,
+      "old_recon_ssim": 0.1967073678970337,
+      "new_recon_psnr": 11.72240990700437,
+      "new_recon_ssim": 0.39375948905944824,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_029\\case_029.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_029",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.748494529177753,
+      "old_recon_ssim": 0.16007226705551147,
+      "new_recon_psnr": 12.169351906088249,
+      "new_recon_ssim": 0.28666746616363525,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_030\\case_030.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_030",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.344454303413436,
+      "old_recon_ssim": 0.18193626403808594,
+      "new_recon_psnr": 12.482622451981467,
+      "new_recon_ssim": 0.3113545775413513,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_031\\case_031.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_031",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.943127342888046,
+      "old_recon_ssim": 0.23407691717147827,
+      "new_recon_psnr": 14.383821641677075,
+      "new_recon_ssim": 0.4327995777130127,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_032\\case_032.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_032",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.532415348075117,
+      "old_recon_ssim": 0.30856043100357056,
+      "new_recon_psnr": 14.722439937808488,
+      "new_recon_ssim": 0.48064345121383667,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_033\\case_033.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_033",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.838865288836123,
+      "old_recon_ssim": 0.15830188989639282,
+      "new_recon_psnr": 16.451428883309372,
+      "new_recon_ssim": 0.41781508922576904,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_034\\case_034.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_034",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.15164675691843,
+      "old_recon_ssim": 0.22629201412200928,
+      "new_recon_psnr": 13.392182456264358,
+      "new_recon_ssim": 0.3908988833427429,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_035\\case_035.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_035",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.993852070107593,
+      "old_recon_ssim": 0.23657262325286865,
+      "new_recon_psnr": 14.7226669561351,
+      "new_recon_ssim": 0.4332335591316223,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_036\\case_036.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_036",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.15936465025884,
+      "old_recon_ssim": 0.24098610877990723,
+      "new_recon_psnr": 13.064203393844476,
+      "new_recon_ssim": 0.3790106177330017,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_037\\case_037.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_037",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.738907397131772,
+      "old_recon_ssim": 0.20453089475631714,
+      "new_recon_psnr": 15.27745110813741,
+      "new_recon_ssim": 0.3990384340286255,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_038\\case_038.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_038",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.338044740353931,
+      "old_recon_ssim": 0.2709748148918152,
+      "new_recon_psnr": 14.280154152916992,
+      "new_recon_ssim": 0.44429922103881836,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_039\\case_039.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_039",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.287809308829752,
+      "old_recon_ssim": 0.20147234201431274,
+      "new_recon_psnr": 14.660833078826276,
+      "new_recon_ssim": 0.422332763671875,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_040\\case_040.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_040",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.826066997583098,
+      "old_recon_ssim": 0.19516050815582275,
+      "new_recon_psnr": 11.366442581433436,
+      "new_recon_ssim": 0.30890172719955444,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_041\\case_041.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_041",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.089782837245718,
+      "old_recon_ssim": 0.2653834819793701,
+      "new_recon_psnr": 11.856195141296515,
+      "new_recon_ssim": 0.36317265033721924,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_042\\case_042.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_042",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.68445246849572,
+      "old_recon_ssim": 0.19401973485946655,
+      "new_recon_psnr": 13.148325560782617,
+      "new_recon_ssim": 0.38883137702941895,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_043\\case_043.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_043",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.710607959983442,
+      "old_recon_ssim": 0.17924094200134277,
+      "new_recon_psnr": 13.31177485790203,
+      "new_recon_ssim": 0.3500419855117798,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_044\\case_044.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_044",
+      "has_ground_truth": true,
+      "old_recon_psnr": 11.13022717138052,
+      "old_recon_ssim": 0.2896096706390381,
+      "new_recon_psnr": 12.581336204215477,
+      "new_recon_ssim": 0.40706056356430054,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_045\\case_045.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_045",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.734076084873792,
+      "old_recon_ssim": 0.2715134620666504,
+      "new_recon_psnr": 13.806547653164674,
+      "new_recon_ssim": 0.4646753668785095,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_046\\case_046.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_046",
+      "has_ground_truth": true,
+      "old_recon_psnr": 13.288140105028601,
+      "old_recon_ssim": 0.24491065740585327,
+      "new_recon_psnr": 15.82426060250684,
+      "new_recon_ssim": 0.5118953585624695,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_047\\case_047.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_047",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.252514641325217,
+      "old_recon_ssim": 0.1539555788040161,
+      "new_recon_psnr": 13.113248165580448,
+      "new_recon_ssim": 0.34564393758773804,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_048\\case_048.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_048",
+      "has_ground_truth": true,
+      "old_recon_psnr": 8.842321059584462,
+      "old_recon_ssim": 0.158270001411438,
+      "new_recon_psnr": 10.876719086030597,
+      "new_recon_ssim": 0.31648850440979004,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_049\\case_049.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_049",
+      "has_ground_truth": true,
+      "old_recon_psnr": 12.270799285533986,
+      "old_recon_ssim": 0.2576562762260437,
+      "new_recon_psnr": 13.064176201822356,
+      "new_recon_ssim": 0.4172666668891907,
+      "split": "OOD"
+    },
+    {
+      "case_path": "output\\phase1_dataset\\test_OOD\\case_050\\case_050.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_stronger\\OOD\\case_050",
+      "has_ground_truth": true,
+      "old_recon_psnr": 10.883365133680735,
+      "old_recon_ssim": 0.3170228600502014,
+      "new_recon_psnr": 11.56028533179935,
+      "new_recon_ssim": 0.39055335521698,
+      "split": "OOD"
+    }
+  ]
+}

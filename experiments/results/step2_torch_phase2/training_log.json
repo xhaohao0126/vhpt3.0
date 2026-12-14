@@ -1,0 +1,35 @@
+{
+  "args": {
+    "data_root": "output\\phase1_dataset",
+    "output_dir": "experiments\\results\\step2_torch_phase2",
+    "epochs": 2,
+    "batch_size": 4,
+    "lr": 0.001,
+    "alpha": 1.0,
+    "beta": 0.01,
+    "physics_metric": "mse",
+    "image_size": 128,
+    "detector_count": 200,
+    "angle_count": 100,
+    "base_channels": 16,
+    "seed": 20260622,
+    "device": "cuda",
+    "max_train_samples": null,
+    "smoke_overfit": false,
+    "no_ramp_filter": false
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "total_loss": 0.004794524954049848,
+      "data_loss": 0.004084430659713689,
+      "physics_loss": 0.071009431052953
+    },
+    {
+      "epoch": 2,
+      "total_loss": 0.0030829266668297352,
+      "data_loss": 0.0024715563951758666,
+      "physics_loss": 0.061137028597295286
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "args": {
+    "model_pth": "experiments\\results\\step2_torch_smoke\\step2_torch_model.pt",
+    "test_root": "output\\phase1_dataset_tiny",
+    "output_dir": "experiments\\results\\phase3_phase4_eval_smoke",
+    "splits": [
+      "ID",
+      "OOD"
+    ],
+    "image_size": 128,
+    "detector_count": 200,
+    "angle_count": 100,
+    "base_channels": 4,
+    "device": "cpu",
+    "no_ramp_filter": false
+  },
+  "records": [
+    {
+      "case_path": "output\\phase1_dataset_tiny\\test_ID\\case_001\\case_001.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_smoke\\ID\\case_001",
+      "has_ground_truth": true,
+      "old_recon_psnr": 9.079325555052137,
+      "old_recon_ssim": 0.2509080767631531,
+      "new_recon_psnr": 7.673566627086995,
+      "new_recon_ssim": 0.07183921337127686,
+      "split": "ID"
+    },
+    {
+      "case_path": "output\\phase1_dataset_tiny\\test_OOD\\case_001\\case_001.mat",
+      "output_dir": "experiments\\results\\phase3_phase4_eval_smoke\\OOD\\case_001",
+      "has_ground_truth": true,
+      "old_recon_psnr": 15.359168424714165,
+      "old_recon_ssim": 0.2751840353012085,
+      "new_recon_psnr": 11.069891460074597,
+      "new_recon_ssim": 0.1660292148590088,
+      "split": "OOD"
+    }
+  ]
+}

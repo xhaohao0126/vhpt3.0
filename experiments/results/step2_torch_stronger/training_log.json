@@ -1,0 +1,143 @@
+{
+  "args": {
+    "data_root": "output\\phase1_dataset",
+    "output_dir": "experiments\\results\\step2_torch_stronger",
+    "epochs": 20,
+    "batch_size": 4,
+    "lr": 0.001,
+    "alpha": 1.0,
+    "beta": 0.01,
+    "physics_metric": "mse",
+    "image_size": 128,
+    "detector_count": 200,
+    "angle_count": 100,
+    "base_channels": 16,
+    "seed": 20260622,
+    "device": "cuda",
+    "max_train_samples": null,
+    "smoke_overfit": false,
+    "no_ramp_filter": false
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "total_loss": 0.004797025907319039,
+      "data_loss": 0.004092844905972015,
+      "physics_loss": 0.07041810246184468
+    },
+    {
+      "epoch": 2,
+      "total_loss": 0.0030816956411581485,
+      "data_loss": 0.002480737559380941,
+      "physics_loss": 0.0600958102196455
+    },
+    {
+      "epoch": 3,
+      "total_loss": 0.003479887603898533,
+      "data_loss": 0.0028913548978744073,
+      "physics_loss": 0.0588532716780901
+    },
+    {
+      "epoch": 4,
+      "total_loss": 0.00334011833765544,
+      "data_loss": 0.002750895209319424,
+      "physics_loss": 0.05892231531441212
+    },
+    {
+      "epoch": 5,
+      "total_loss": 0.0031215498480014502,
+      "data_loss": 0.002543590841232799,
+      "physics_loss": 0.05779590159654617
+    },
+    {
+      "epoch": 6,
+      "total_loss": 0.002873245531809516,
+      "data_loss": 0.0022911389131331818,
+      "physics_loss": 0.05821066284552216
+    },
+    {
+      "epoch": 7,
+      "total_loss": 0.0028042057348648085,
+      "data_loss": 0.002227009272610303,
+      "physics_loss": 0.057719648107886316
+    },
+    {
+      "epoch": 8,
+      "total_loss": 0.0027650598558830097,
+      "data_loss": 0.0021874647197546435,
+      "physics_loss": 0.05775951465591788
+    },
+    {
+      "epoch": 9,
+      "total_loss": 0.002805901764368173,
+      "data_loss": 0.0022235997341340406,
+      "physics_loss": 0.05823020424693823
+    },
+    {
+      "epoch": 10,
+      "total_loss": 0.002601397738326341,
+      "data_loss": 0.0020206900517223403,
+      "physics_loss": 0.05807077001780272
+    },
+    {
+      "epoch": 11,
+      "total_loss": 0.0027043869689805434,
+      "data_loss": 0.0021180326375178993,
+      "physics_loss": 0.058635433930903674
+    },
+    {
+      "epoch": 12,
+      "total_loss": 0.00250501369999256,
+      "data_loss": 0.001916690636135172,
+      "physics_loss": 0.05883230730891228
+    },
+    {
+      "epoch": 13,
+      "total_loss": 0.002303800015943125,
+      "data_loss": 0.0017280593512987252,
+      "physics_loss": 0.05757406821474433
+    },
+    {
+      "epoch": 14,
+      "total_loss": 0.0020430964522529394,
+      "data_loss": 0.0014595043522422201,
+      "physics_loss": 0.05835921180434525
+    },
+    {
+      "epoch": 15,
+      "total_loss": 0.00218658585275989,
+      "data_loss": 0.0016171548710553908,
+      "physics_loss": 0.05694309995509684
+    },
+    {
+      "epoch": 16,
+      "total_loss": 0.0018736986524891107,
+      "data_loss": 0.001319081217952771,
+      "physics_loss": 0.055461744647473096
+    },
+    {
+      "epoch": 17,
+      "total_loss": 0.0017681087504024617,
+      "data_loss": 0.001214410240208963,
+      "physics_loss": 0.055369851794093844
+    },
+    {
+      "epoch": 18,
+      "total_loss": 0.00175487975764554,
+      "data_loss": 0.0012016883832984605,
+      "physics_loss": 0.05531913859769702
+    },
+    {
+      "epoch": 19,
+      "total_loss": 0.0017410780739737675,
+      "data_loss": 0.0011962858733022585,
+      "physics_loss": 0.054479220733046535
+    },
+    {
+      "epoch": 20,
+      "total_loss": 0.0015924504608847202,
+      "data_loss": 0.0010459657697356305,
+      "physics_loss": 0.05464847079478204
+    }
+  ]
+}

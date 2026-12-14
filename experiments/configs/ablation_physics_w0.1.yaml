@@ -1,0 +1,42 @@
+experiment:
+  name: ablation_physics_w0.1
+  description: Physics-informed Step2 model with moderate FBP-to-GT reconstruction-domain weight.
+  model_type: Step2UNet
+  comparison_group: phase2_ablation
+
+data:
+  data_root: output/phase1_dataset
+  train_split: train
+  val_split: val
+  test_splits:
+    - ID
+    - OOD
+  image_size: 128
+  detector_count: 200
+  angle_count: 100
+
+training:
+  epochs: 100
+  batch_size: 4
+  learning_rate: 0.001
+  optimizer: Adam
+  seed: 20260622
+  device: cuda
+  early_stopping:
+    enabled: true
+    patience: 15
+    min_delta: 0.0
+
+loss:
+  use_physics_loss: true
+  data_loss: mse
+  physics_metric: mse
+  alpha: 1.0
+  beta: 0.1
+  no_ramp_filter: false
+
+outputs:
+  output_dir: experiments/results/phase2_ablation
+  experiment_name: physics_w0.1
+  best_model: best_model.pt
+  tensorboard_dir: tensorboard
