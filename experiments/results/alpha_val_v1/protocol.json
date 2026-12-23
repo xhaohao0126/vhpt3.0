@@ -1,0 +1,28 @@
+{
+  "split": "val",
+  "seed": 20260622,
+  "mask": "1:16 inclusive, detector rFFT",
+  "alpha": [
+    0.0,
+    0.1,
+    0.2,
+    0.3,
+    0.4,
+    0.5,
+    0.6,
+    0.7,
+    0.8,
+    0.9,
+    1.0
+  ],
+  "tv_lambda": 0.0001,
+  "tv_steps": 320,
+  "primary": "maximize TV SSIM recovery on validation",
+  "reference": "FBP retention >= .50 separately",
+  "script": "005111f9c0c9462ad917b4eda2258f8535110d83ec7b14eaa28bb9d2447fe008",
+  "predictions": "93a42d4d2aee5226e5a9eca955c36b564f5d5259cb918b77417756c5c2451109",
+  "weights": {
+    "A": "8f688064736356d35469eaf6a894c1c49026341d975ba6744a0a00b8052ee932",
+    "M50": "a3e6a9423a6fc623325fd95558c327cce6c883ddd8758f0e376c88200b4a54db"
+  }
+}

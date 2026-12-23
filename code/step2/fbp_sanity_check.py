@@ -49,14 +49,6 @@ def normalize01(array: np.ndarray, eps: float = 1e-8) -> np.ndarray:
     return ((arr - mn) / (mx - mn + eps)).astype(np.float32)
 
 
-def normalize_pair_reference(sino: np.ndarray, reference: np.ndarray, eps: float = 1e-8) -> np.ndarray:
-    sino = np.asarray(sino, dtype=np.float32)
-    reference = np.asarray(reference, dtype=np.float32)
-    mn = float(min(np.min(sino), np.min(reference)))
-    mx = float(max(np.max(sino), np.max(reference)))
-    return ((sino - mn) / (mx - mn + eps)).astype(np.float32)
-
-
 def calculate_psnr(pred: np.ndarray, target: np.ndarray, eps: float = 1e-12) -> float:
     pred_n = normalize01(pred)
     target_n = normalize01(target)
@@ -101,7 +93,7 @@ def save_comparison_figure(path: Path, sino_clean: np.ndarray, recon: np.ndarray
     plt.close(fig)
 
 
-def render_markdown(records: list[dict[str, Any]], figures_dir: Path) -> str:
+def render_markdown(records: list[dict[str, Any]], figures_dir: Path, geometry: str) -> str:
     psnrs = [r["psnr"] for r in records if math.isfinite(r["psnr"])]
     ssims = [r["ssim"] for r in records if math.isfinite(r["ssim"])]
     mean_psnr = float(np.mean(psnrs)) if psnrs else float("nan")
@@ -111,6 +103,7 @@ def render_markdown(records: list[dict[str, Any]], figures_dir: Path) -> str:
         "# FBP Sanity Check",
         "",
         "This report reconstructs randomly selected validation `sino_clean` samples with the project DifferentiableFBP operator and compares the reconstructed images against `mu`.",
+        f"Projection geometry is `{geometry}`.",
         "",
         f"Figures directory: `{figures_dir}`",
         "",
@@ -152,6 +145,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--image-size", type=int, default=128)
     parser.add_argument("--detector-count", type=int, default=200)
     parser.add_argument("--angle-count", type=int, default=100)
+    parser.add_argument("--geometry", choices=["legacy", "angles_only", "aligned"], default="aligned")
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     parser.add_argument("--no-ramp-filter", action="store_true")
     return parser.parse_args()
@@ -175,6 +169,7 @@ def main() -> None:
         image_size=args.image_size,
         detector_count=args.detector_count,
         angle_count=args.angle_count,
+        geometry=args.geometry,
         apply_ramp_filter=not args.no_ramp_filter,
         normalize_output=True,
     ).to(device)
@@ -189,9 +184,8 @@ def main() -> None:
                 raise KeyError(f"{case_path} is missing required keys: {missing}")
 
             sino_clean_raw = np.asarray(mat["sino_clean"], dtype=np.float32)
-            sino_blur_raw = np.asarray(mat["sino_blur"], dtype=np.float32)
             mu = np.asarray(mat["mu"], dtype=np.float32)
-            sino_clean = normalize_pair_reference(sino_clean_raw, sino_blur_raw)
+            sino_clean = normalize01(sino_clean_raw)
 
             recon = tensor_to_image(fbp(to_sino_tensor(sino_clean, device)))
             psnr = calculate_psnr(recon, mu)
@@ -209,7 +203,7 @@ def main() -> None:
             )
 
     output_md.parent.mkdir(parents=True, exist_ok=True)
-    output_md.write_text(render_markdown(records, figures_dir), encoding="utf-8")
+    output_md.write_text(render_markdown(records, figures_dir, args.geometry), encoding="utf-8")
     print(f"FBP sanity check written to {output_md}")
     print(f"Figures written to {figures_dir}")
 

@@ -1,0 +1,36 @@
+{
+  "files": {
+    "experiments/results/confirmation_v1/weights.json": "2c56b2f3c51b650e107ee37a9d5104676cc2d0da372f6bccca4e9bdf2106026e",
+    "experiments/results/alpha_follow_v1/plan.json": "56e86513620af0c48923b14a7d9731398d659a52dfdba4caa7d75efbc21f1567",
+    "experiments/results/alpha_follow_v1/masks.json": "46b427f2233afe4f398f3ff23e133b3db161f3744fa54052e573811b9c5a4a2c",
+    "experiments/results/confirmation_v1/projection.mat": "3ae6693cdd0e64bed82470789c228d47e599eed6865a652ce9678cceadb128e8",
+    "experiments/results/confirmation_v1/tv_config.mat": "31c8ca92e9ceb573981871f91fcc3efb568543744c90b5c379a36ad4c95b469e",
+    "C:/Users/szh/Desktop/vhpt3.0/code/step2/alpha_follow.py": "d9c2ab0576d7e5e420bf2261e153686d35a564ab986eda07d189c7073b8b49cf",
+    "C:/Users/szh/Desktop/vhpt3.0/code/step2/alpha_holdout.py": "cf3225e5b7364d910dc943e079b9c81491a58660dd8c7350ea9fbad58a989276",
+    "C:/Users/szh/Desktop/vhpt3.0/code/step2/alpha_validation.py": "005111f9c0c9462ad917b4eda2258f8535110d83ec7b14eaa28bb9d2447fe008",
+    "C:/Users/szh/Desktop/vhpt3.0/code/step2/generate_dataset.py": "b58a68b6932849839516355114b6a612a5aa8b1dfc597396fb17b85f77b50d48",
+    "C:/Users/szh/Desktop/vhpt3.0/code/step2/alpha_stats.py": "a44bb0cd93c1307fc9bf140baf4b4efc558d0831f6222dac35cbe7c2fc7e987f",
+    "C:/Users/szh/Desktop/vhpt3.0/code/step2/tv_transfer.py": "206299cc668ff2cb3d4075790d358308645909e6c7480fdb9e405a6f83c0f56f",
+    "C:/Users/szh/Desktop/vhpt3.0/code/step2/mechanism.py": "c02b6c767d1be0db745ca3ce372b5a87c8fdc21e270ea581fa25cb65e1352cde"
+  },
+  "prior": 1550,
+  "seed": 96314851,
+  "counts": {
+    "ID": 100,
+    "OOD": 50
+  },
+  "seeds": [
+    20260622,
+    20260623,
+    20260624
+  ],
+  "primary": "low_01 vs fixed full_match TV SSIM per split",
+  "secondary": "A M50 low_00 low_02 high_match old_combined, report paired FBP SSIM and all MSE",
+  "full": 0.5339107513427734,
+  "high": 0.4700794219970703,
+  "low": "1..16, keep M50 DC and high. alpha 0.1 primary and 0.2 secondary",
+  "tv": "q=2 lambda=1e-4 320 iterations",
+  "statistics": "mean over 3 seeds within case then 10000 paired bootstrap draws",
+  "student": "per seed Step2UNet same A init and batches, 20 epochs AdamW lr .001 wd 0, MSE to low_01 on 800 train inputs only, last epoch, no selection",
+  "transfer": "CGLS on same geometry 12 steps zero init no positivity, norm input then minmax output. All frozen including student. No tuning."
+}

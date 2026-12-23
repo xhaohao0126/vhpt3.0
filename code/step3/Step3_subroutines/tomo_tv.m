@@ -18,7 +18,15 @@ function u = tomo_tv(m, A, q_exp, lambda, maxits, fignum)
     q_exp_dual = q_exp/(q_exp - 1);
         
 % Size of tomographic image is N^2
-N = sqrt(size(A,2)); 
+if isstruct(A)
+    N = A.N;
+    forward = A.forward;
+    adj = A.adjoint;
+else
+    N = sqrt(size(A,2));
+    forward = @(x) A*x;
+    adj = @(y) A.'*y;
+end
 
 u   = zeros(N); 
 u_  = u;
@@ -33,7 +41,7 @@ py  = zeros(N);
     
     for k=1:maxits
         % ascend step for v
-        v = v + sigma*(reshape(A*u(:),size(m)) - m);
+        v = v + sigma*(reshape(forward(u(:)),size(m)) - m);
         vabs = abs(v);
         vabsnew = proximal(vabs, sigma, q_exp_dual);
         I = vabs > 0;
@@ -53,7 +61,7 @@ py  = zeros(N);
         
         % descend step
         uold = u;
-        adjoint = reshape(A.'*v(:),N,N);
+        adjoint = reshape(adj(v(:)),N,N);
         div = dxm_ad(px) + dym_ad(py);
         
         u = u - tau*(adjoint - div);
@@ -62,7 +70,7 @@ py  = zeros(N);
         % leading point
         u_ = 2*u - uold;
         
-    if (mod(k,50) == 1)
+    if (~isempty(fignum) && mod(k,50) == 1)
         figure(fignum);
         imagesc(u); 
         colormap gray(256);

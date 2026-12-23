@@ -38,6 +38,7 @@ class DifferentiableFBP(nn.Module):
         apply_ramp_filter: bool = True,
         normalize_output: bool = True,
         eps: float = 1e-8,
+        geometry: Literal["legacy", "angles_only", "aligned"] = "aligned",
     ) -> None:
         super().__init__()
         self.image_size = image_size
@@ -47,17 +48,29 @@ class DifferentiableFBP(nn.Module):
         self.normalize_output = normalize_output
         self.eps = eps
 
+        if geometry not in ("legacy", "angles_only", "aligned"):
+            raise ValueError(f"Unknown geometry {geometry}")
+        self.geometry = geometry
         if angles is None:
-            angles = torch.linspace(0.0, math.pi, angle_count)
+            if geometry == "legacy":
+                angles = torch.linspace(0.0, math.pi, angle_count)
+            else:
+                angles = torch.arange(angle_count) * (math.pi / angle_count)
         elif angles.numel() != angle_count:
             raise ValueError(f"angles has {angles.numel()} values, expected {angle_count}")
 
         self.register_buffer("angles", angles.float())
 
-        coords = torch.linspace(-1.0, 1.0, image_size)
+        # cv2.resize maps i to (i + .5) * D / N - .5 in detector pixels.
+        coords = (torch.arange(image_size) + 0.5) * (2.0 / image_size) - 1.0
+        if geometry != "aligned":
+            coords = torch.linspace(-1.0, 1.0, image_size)
         yy, xx = torch.meshgrid(coords, coords, indexing="ij")
         self.register_buffer("xx", xx.float())
         self.register_buffer("yy", yy.float())
+        theta = self.angles[:, None, None]
+        t = xx.to(theta) * theta.cos() + yy.to(theta) * theta.sin()
+        self.register_buffer("grid", torch.stack([torch.zeros_like(t), t], -1), persistent=False)
 
     def ramp_filter(self, sino: torch.Tensor) -> torch.Tensor:
         """Apply a simple Ram-Lak ramp filter along the detector dimension."""
@@ -86,33 +99,13 @@ class DifferentiableFBP(nn.Module):
         if angle_count != self.angle_count:
             raise ValueError(f"Expected angle_count={self.angle_count}, got {angle_count}")
 
-        img = torch.zeros(
-            (batch_size, 1, self.image_size, self.image_size),
-            device=sino.device,
-            dtype=sino.dtype,
+        # Treat angles as batches and samples as channels to reuse one sampling grid.
+        projections = sino.permute(3, 0, 2, 1).contiguous()
+        sampled = F.grid_sample(
+            projections, self.grid.to(sino), mode="bilinear", padding_mode="zeros",
+            align_corners=self.geometry != "aligned",
         )
-
-        xx = self.xx.to(device=sino.device, dtype=sino.dtype)
-        yy = self.yy.to(device=sino.device, dtype=sino.dtype)
-        angles = self.angles.to(device=sino.device, dtype=sino.dtype)
-
-        for angle_idx in range(self.angle_count):
-            theta = angles[angle_idx]
-            detector_coord = xx * torch.cos(theta) + yy * torch.sin(theta)
-            grid_x = torch.zeros_like(detector_coord)
-            grid_y = detector_coord
-            grid = torch.stack([grid_x, grid_y], dim=-1)
-            grid = grid.unsqueeze(0).repeat(batch_size, 1, 1, 1)
-
-            projection = sino[:, :, :, angle_idx].unsqueeze(-1)
-            sampled = F.grid_sample(
-                projection,
-                grid,
-                mode="bilinear",
-                padding_mode="zeros",
-                align_corners=True,
-            )
-            img = img + sampled
+        img = sampled.sum(0).unsqueeze(1)
 
         img = img * (math.pi / max(self.angle_count, 1))
         if self.normalize_output:
@@ -201,6 +194,7 @@ class CompositePhysicsLoss(nn.Module):
         apply_ramp_filter: bool = True,
         normalize_fbp_output: bool = True,
         normalize_mu: bool = True,
+        geometry: Literal["legacy", "angles_only", "aligned"] = "aligned",
     ) -> None:
         super().__init__()
         if physics_metric is not None:
@@ -226,6 +220,7 @@ class CompositePhysicsLoss(nn.Module):
             angles=angles,
             apply_ramp_filter=apply_ramp_filter,
             normalize_output=normalize_fbp_output,
+            geometry=geometry,
         )
         self.mse = nn.MSELoss()
         self.l1 = nn.L1Loss()

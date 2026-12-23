@@ -1,0 +1,350 @@
+[
+  {
+    "path": "experiments/results/thesis_v1/A_20260622",
+    "completed": {
+      "sha256": "8f688064736356d35469eaf6a894c1c49026341d975ba6744a0a00b8052ee932",
+      "epochs": 20,
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "A",
+      "seed": 20260622,
+      "beta": 0.0,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "17b8a586407a51bbab8e4963ec38ebc934e92b27f4a8c6945b767c085b2d5e41",
+      "order_sha256": "0abed7e02f5ac520ab47b7fdb5eb71d11e1ea314e6d282c66214fb9ba4d5a638",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/thesis_v1/B_20260622",
+    "completed": {
+      "sha256": "4996d40c07430592f4507e3a3edfff84d3aa506f023dc810f42467bc2d31f95d",
+      "epochs": 20,
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "B",
+      "seed": 20260622,
+      "beta": 0.01,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "17b8a586407a51bbab8e4963ec38ebc934e92b27f4a8c6945b767c085b2d5e41",
+      "order_sha256": "0abed7e02f5ac520ab47b7fdb5eb71d11e1ea314e6d282c66214fb9ba4d5a638",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/sensitivity_v1/M50_20260622",
+    "completed": {
+      "epochs": 20,
+      "sha256": "a3e6a9423a6fc623325fd95558c327cce6c883ddd8758f0e376c88200b4a54db",
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "M50",
+      "seed": 20260622,
+      "beta": 0.5,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "17b8a586407a51bbab8e4963ec38ebc934e92b27f4a8c6945b767c085b2d5e41",
+      "order_sha256": "0abed7e02f5ac520ab47b7fdb5eb71d11e1ea314e6d282c66214fb9ba4d5a638",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/sensitivity_v1/S_20260622",
+    "completed": {
+      "epochs": 20,
+      "sha256": "2bdd7b7203ce7aab9829e6dfbe91e3e763c197e3cc95dfdcc3561a4bd4a9df40",
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "S",
+      "seed": 20260622,
+      "beta": 0.01,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "ssim",
+      "geometry": "aligned",
+      "initial_sha256": "17b8a586407a51bbab8e4963ec38ebc934e92b27f4a8c6945b767c085b2d5e41",
+      "order_sha256": "0abed7e02f5ac520ab47b7fdb5eb71d11e1ea314e6d282c66214fb9ba4d5a638",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/thesis_v1/A_20260623",
+    "completed": {
+      "sha256": "31009ca8f2ef023a9f02c8c3bb8732ab175c3142f475aa47b84dd4615d749286",
+      "epochs": 20,
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "A",
+      "seed": 20260623,
+      "beta": 0.0,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "b21160c1781e45a95db369e0cd63fa8664f0906034f9777a377736f3c6097258",
+      "order_sha256": "f43a32cb2404fb8c4910e1a0e6be3614d02f6e93adcac755bd72868bf5c00733",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/thesis_v1/B_20260623",
+    "completed": {
+      "sha256": "f5d51eba21a34e178b769d04726688635e412436cf6d7a18341a98bc9bc28627",
+      "epochs": 20,
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "B",
+      "seed": 20260623,
+      "beta": 0.01,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "b21160c1781e45a95db369e0cd63fa8664f0906034f9777a377736f3c6097258",
+      "order_sha256": "f43a32cb2404fb8c4910e1a0e6be3614d02f6e93adcac755bd72868bf5c00733",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/confirmation_v1/M50_20260623",
+    "completed": {
+      "epochs": 20,
+      "sha256": "9ede7de2b436f101e8f4e5bafde556a64881ea1505c1468096594266acaccc29",
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "M50",
+      "seed": 20260623,
+      "beta": 0.5,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "b21160c1781e45a95db369e0cd63fa8664f0906034f9777a377736f3c6097258",
+      "order_sha256": "f43a32cb2404fb8c4910e1a0e6be3614d02f6e93adcac755bd72868bf5c00733",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/confirmation_v1/S_20260623",
+    "completed": {
+      "epochs": 20,
+      "sha256": "ef09e732eaf67b5a586ce77f192da0a145a409f18c7e1d28413d20f1b303d88b",
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "S",
+      "seed": 20260623,
+      "beta": 0.01,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "ssim",
+      "geometry": "aligned",
+      "initial_sha256": "b21160c1781e45a95db369e0cd63fa8664f0906034f9777a377736f3c6097258",
+      "order_sha256": "f43a32cb2404fb8c4910e1a0e6be3614d02f6e93adcac755bd72868bf5c00733",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/thesis_v1/A_20260624",
+    "completed": {
+      "sha256": "0078bffb09f39d76faa3246895269a3ad6a623cefbff488ed4535634225ee0dd",
+      "epochs": 20,
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "A",
+      "seed": 20260624,
+      "beta": 0.0,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "37b69c7a2603d589df1f94928f203a416a8164d4f7c16cdc8481d084e144c5da",
+      "order_sha256": "6b16ef623d66ef7dae3c08ad624af9abe5c90a821744e7a0a995d22e8c517eff",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/thesis_v1/B_20260624",
+    "completed": {
+      "sha256": "90ce189a24e0bc3275799967135fc6261c7a3e76746c59bdbeb080b66a37b4f7",
+      "epochs": 20,
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "B",
+      "seed": 20260624,
+      "beta": 0.01,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "37b69c7a2603d589df1f94928f203a416a8164d4f7c16cdc8481d084e144c5da",
+      "order_sha256": "6b16ef623d66ef7dae3c08ad624af9abe5c90a821744e7a0a995d22e8c517eff",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/confirmation_v1/M50_20260624",
+    "completed": {
+      "epochs": 20,
+      "sha256": "91c26335e399c47d417498fbb4da1a9cf9652a5d571e689c076a24497025abb5",
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "M50",
+      "seed": 20260624,
+      "beta": 0.5,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "mse",
+      "geometry": "aligned",
+      "initial_sha256": "37b69c7a2603d589df1f94928f203a416a8164d4f7c16cdc8481d084e144c5da",
+      "order_sha256": "6b16ef623d66ef7dae3c08ad624af9abe5c90a821744e7a0a995d22e8c517eff",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  },
+  {
+    "path": "experiments/results/confirmation_v1/S_20260624",
+    "completed": {
+      "epochs": 20,
+      "sha256": "42512897475b5a8b347590698522f3d6f3beaf64a5b1f2fc25ab5a756c810e34",
+      "updates": 4000,
+      "reload_equal": true
+    },
+    "config": {
+      "arm": "S",
+      "seed": 20260624,
+      "beta": 0.01,
+      "alpha": 1,
+      "optimizer": "AdamW",
+      "lr": 0.001,
+      "weight_decay": 0.0,
+      "batch_size": 4,
+      "epochs": 20,
+      "base_channels": 16,
+      "data_loss": "mse",
+      "physics_loss": "ssim",
+      "geometry": "aligned",
+      "initial_sha256": "37b69c7a2603d589df1f94928f203a416a8164d4f7c16cdc8481d084e144c5da",
+      "order_sha256": "6b16ef623d66ef7dae3c08ad624af9abe5c90a821744e7a0a995d22e8c517eff",
+      "device": "cuda",
+      "normalization": "per-array minmax",
+      "dtype": "float32"
+    }
+  }
+]

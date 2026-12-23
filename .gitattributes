@@ -1,0 +1,16 @@
+# Match the working-tree bytes used for the archived SHA-256 checks.
+code/step2/*.py text eol=lf
+code/step2/evaluate_model.py text eol=crlf
+code/step2/fbp_sanity_check.py text eol=crlf
+code/step2/generate_dataset.py text eol=crlf
+code/step2/train_step2*.py text eol=crlf
+code/physics/torch_fbp_loss.py text eol=crlf
+output/phase1_dataset/manifest.json text eol=crlf
+experiments/qc/thesis_v1/**/*.json text eol=crlf
+experiments/qc/thesis_v1/**/*.csv text eol=crlf
+experiments/results/*_v[12]/**/*.csv text eol=crlf
+experiments/results/*_v[12]/**/*.json text eol=crlf
+*.mat binary
+*.npz binary
+*.npy binary
+*.pt binary

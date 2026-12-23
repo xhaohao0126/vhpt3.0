@@ -55,15 +55,9 @@ def normalize01(array: np.ndarray, eps: float = 1e-8) -> np.ndarray:
     return ((array - mn) / (mx - mn + eps)).astype(np.float32)
 
 
-def normalize_like_training(sino_blur: np.ndarray, sino_clean: Optional[np.ndarray]) -> np.ndarray:
-    sino_blur = np.asarray(sino_blur, dtype=np.float32)
-    if sino_clean is None:
-        return normalize01(sino_blur)
-
-    sino_clean = np.asarray(sino_clean, dtype=np.float32)
-    pair_min = float(min(np.min(sino_clean), np.min(sino_blur)))
-    pair_max = float(max(np.max(sino_clean), np.max(sino_blur)))
-    return ((sino_blur - pair_min) / (pair_max - pair_min + 1e-8)).astype(np.float32)
+def normalize_like_training(sino_blur: np.ndarray, sino_clean: Optional[np.ndarray] = None) -> np.ndarray:
+    """Keep the historical call signature. A label never sets the input scale."""
+    return normalize01(sino_blur)
 
 
 def to_model_tensor(sino: np.ndarray, device: torch.device) -> torch.Tensor:
@@ -249,6 +243,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--image-size", type=int, default=128)
     parser.add_argument("--detector-count", type=int, default=200)
     parser.add_argument("--angle-count", type=int, default=100)
+    parser.add_argument("--geometry", choices=["legacy", "angles_only", "aligned"], default="aligned")
     parser.add_argument("--base-channels", type=int, default=16)
     parser.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
     parser.add_argument("--no-ramp-filter", action="store_true")
@@ -275,6 +270,7 @@ def main() -> None:
         image_size=args.image_size,
         detector_count=args.detector_count,
         angle_count=args.angle_count,
+        geometry=args.geometry,
         apply_ramp_filter=not args.no_ramp_filter,
         normalize_output=True,
     ).to(device)

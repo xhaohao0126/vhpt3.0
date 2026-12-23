@@ -1,0 +1,11 @@
+{
+  "method": "CGLS on same geometry 12 steps zero init no positivity, norm input then minmax output. All frozen including student. No tuning.",
+  "source": "d4e17ef50ce22dd399e51d407f8a57d4cb896adfe23610e7341e406956dd1b71",
+  "weights": {
+    "20260622": "9a2d958fea10add00e39d6ab21a6ecfac2eaee2f686a403065f1407ae492b3a2",
+    "20260623": "45117670d01abd2af3cd201ce811b29a712536521459bfe7a91a2d7f2be2f38d",
+    "20260624": "4aabc9aea4ecbcde32841fd6bb189ba23dfef5c904ca060377035f53a2409f81"
+  },
+  "lock": "044115f7dde5ecc61b3e33d3ed1e3aac47b270ec5ce55bf19bc883c688e3c8eb",
+  "lsqr_relative_double_error": 5.2167082944844626e-08
+}

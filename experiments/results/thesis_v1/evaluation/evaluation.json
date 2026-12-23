@@ -1,0 +1,14 @@
+{
+  "script": "45907dd9e97ad6621f150c3d53dfcf55c65a0e3e1b826706503f159ca61755bd",
+  "protocol": "d2cc63a72f526be892a5f057332c94b2825a79bbcd9059c576359bd90e5003aa",
+  "records": "f70f35d3a534b7be1357828b8edee81f0516f1a3e48917e934aa46dadf353dd6",
+  "device": "cuda",
+  "metric_direction": "B minus A",
+  "criteria": "higher SSIM and PSNR, lower sinogram MSE",
+  "figures_seed": 20260622,
+  "plot_order": [
+    "minimum",
+    "nearest median",
+    "maximum"
+  ]
+}

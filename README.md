@@ -1,5 +1,11 @@
 # VHPT with TV Reconstruction: a Software Package for Regularized Virtual Hybrid Parallel-Beam Tomography
 
+### 硕士论文与实验进展
+
+[论文工作稿](硕士论文/论文.md) · [实验路线与进度](硕士论文/实验行动路线.md) · [连续低频调控](experiments/results/alpha_val_v1/README.md) · [三种子复核、独立验证及跨算子结果](experiments/results/alpha_follow_v1/README.md)
+
+仓库保留实验协议、模型权重、评分表、图表和留出体模。已保存的统计结果可直接查看。完整重跑请使用独立副本，按阶段报告重新生成分布偏移样本、MATLAB TV 中间输入输出及水槽重建缓存。历史冻结协议记录了运行时的本机路径，异机复算请在副本中重新生成协议。
+
 ### Creators
 
 Copyright (c) 2024 Melody Alsaker, Siiri Rautio, Samuli Siltanen

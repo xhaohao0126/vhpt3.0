@@ -1,0 +1,6 @@
+{
+  "sha256": "4996d40c07430592f4507e3a3edfff84d3aa506f023dc810f42467bc2d31f95d",
+  "epochs": 20,
+  "updates": 4000,
+  "reload_equal": true
+}

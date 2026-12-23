@@ -1,0 +1,48 @@
+{
+  "plans": {
+    "A": [
+      0.0,
+      "mse"
+    ],
+    "B": [
+      0.01,
+      "mse"
+    ],
+    "M05": [
+      0.05,
+      "mse"
+    ],
+    "M10": [
+      0.1,
+      "mse"
+    ],
+    "M50": [
+      0.5,
+      "mse"
+    ],
+    "S": [
+      0.01,
+      "ssim"
+    ],
+    "MS": [
+      0.01,
+      "mse_ssim"
+    ]
+  },
+  "seed": 20260622,
+  "script": "3642506a66c8752bf365e290291f4fc868ec93632c06a9f43f942b22718ee1c9",
+  "parent": "d2cc63a72f526be892a5f057332c94b2825a79bbcd9059c576359bd90e5003aa",
+  "reused": [
+    "A",
+    "B"
+  ],
+  "primary": "mean validation reconstruction SSIM",
+  "secondary": [
+    "PSNR",
+    "sinogram MSE",
+    "weighted parameter gradients"
+  ],
+  "weights": "epoch 20",
+  "mixed": "MSE + 0.1*(1-SSIM)",
+  "selection": "validation only"
+}

@@ -1,0 +1,20 @@
+{
+  "arm": "A",
+  "seed": 20260624,
+  "beta": 0.0,
+  "alpha": 1,
+  "optimizer": "AdamW",
+  "lr": 0.001,
+  "weight_decay": 0.0,
+  "batch_size": 4,
+  "epochs": 20,
+  "base_channels": 16,
+  "data_loss": "mse",
+  "physics_loss": "mse",
+  "geometry": "aligned",
+  "initial_sha256": "37b69c7a2603d589df1f94928f203a416a8164d4f7c16cdc8481d084e144c5da",
+  "order_sha256": "6b16ef623d66ef7dae3c08ad624af9abe5c90a821744e7a0a995d22e8c517eff",
+  "device": "cuda",
+  "normalization": "per-array minmax",
+  "dtype": "float32"
+}

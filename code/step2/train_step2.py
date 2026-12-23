@@ -31,7 +31,6 @@ import scipy.io
 import torch
 import torch.nn as nn
 from torch.utils.data import DataLoader, Dataset, Subset
-from torch.utils.tensorboard import SummaryWriter
 
 PROJECT_ROOT = Path(__file__).resolve().parents[2]
 PHYSICS_MODULE_PATH = PROJECT_ROOT / "code" / "physics" / "torch_fbp_loss.py"
@@ -88,10 +87,8 @@ class Step2MatDataset(Dataset):
 
         if self.normalize:
             mu = self._normalize01(mu)
-            pair_min = float(min(sino_clean.min(), sino_blur.min()))
-            pair_max = float(max(sino_clean.max(), sino_blur.max()))
-            sino_clean = ((sino_clean - pair_min) / (pair_max - pair_min + 1e-8)).astype(np.float32)
-            sino_blur = ((sino_blur - pair_min) / (pair_max - pair_min + 1e-8)).astype(np.float32)
+            sino_clean = self._normalize01(sino_clean)
+            sino_blur = self._normalize01(sino_blur)
 
         return {
             "mu": torch.from_numpy(mu).unsqueeze(0).float(),
@@ -315,6 +312,8 @@ def parse_args() -> argparse.Namespace:
 
 
 def main() -> None:
+    from torch.utils.tensorboard import SummaryWriter
+
     args = parse_args()
     set_seed(args.seed)
 

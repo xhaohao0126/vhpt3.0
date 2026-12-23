@@ -1,0 +1,90 @@
+{
+  "git": "a379b0e089b235d5b79a7c799e3bf9f979bf59c0",
+  "python": "3.12.9 (main, Feb 12 2025, 14:52:31) [MSC v.1942 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26300-SP0",
+  "torch": "2.14.1+cu126",
+  "cuda": "12.6",
+  "cudnn": 91002,
+  "scipy": "1.18.1",
+  "cv2": "5.1.0",
+  "numpy": "2.5.4",
+  "matplotlib": "3.11.2",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "manifest": "4e5acbda4183bb48755e84a1f622569e382972d3a57631cc7bf97294aaddda21",
+  "cases": "6bc294e4ac682282b182376b5e2cba71ce22c9b9e0285226848ba259c766195d",
+  "unique_mu": 1050,
+  "sources": {
+    "code/physics/torch_fbp_loss.py": "ffff458c8ea677b7a50d6ccad7d49e06f1415230453593bfc8790f654fd7ffbf",
+    "code/step2/calibrate_fbp.py": "48cddce71c7e5242dc035a81afdde16e9826261d25d0c4debb545321264cfe87",
+    "code/step2/generate_dataset.py": "b58a68b6932849839516355114b6a612a5aa8b1dfc597396fb17b85f77b50d48",
+    "code/step2/train_step2.py": "4ecb5ec1c1326988594bd3f8715c1b58f98cb0fb7932a64529b742249e94f6eb",
+    "code/step2/evaluate_model.py": "1cbcd5c470c619e153436b0eaa327750e181aad79b028d1c5abbe4695ba726f4",
+    "code/step2/train_step2_torch.py": "b5f03a192c7474af13e4ce01fe292da2a935dcb2b3cfbcfb06faef97087412f5"
+  },
+  "label_independent": true,
+  "strict_load": true,
+  "gradient_norm": 0.30054694414138794,
+  "half_max_centroid": true,
+  "validation": [
+    {
+      "geometry": "legacy",
+      "input": "sino_clean",
+      "n": 100,
+      "psnr": 10.768166980855742,
+      "ssim": 0.42602493584156037,
+      "centroid_px": 6.202152981441747,
+      "dy": -0.2689809360880389,
+      "dx": 0.48099891419835245
+    },
+    {
+      "geometry": "legacy",
+      "input": "sino_blur",
+      "n": 100,
+      "psnr": 10.429391042561251,
+      "ssim": 0.28457841873168943,
+      "centroid_px": 6.187297723796985,
+      "dy": -0.5899886821681216,
+      "dx": 0.5093570659836805
+    },
+    {
+      "geometry": "angles_only",
+      "input": "sino_clean",
+      "n": 100,
+      "psnr": 10.900230643350561,
+      "ssim": 0.44864868879318237,
+      "centroid_px": 6.121804910877105,
+      "dy": -0.24347566907790266,
+      "dx": 0.41374043277356576
+    },
+    {
+      "geometry": "angles_only",
+      "input": "sino_blur",
+      "n": 100,
+      "psnr": 10.521064630078902,
+      "ssim": 0.29049879908561704,
+      "centroid_px": 6.137430590315502,
+      "dy": -0.5837266013608418,
+      "dx": 0.45822984343055223
+    },
+    {
+      "geometry": "aligned",
+      "input": "sino_clean",
+      "n": 100,
+      "psnr": 10.909545447899443,
+      "ssim": 0.45051904320716857,
+      "centroid_px": 6.121465777998627,
+      "dy": -0.31339424788645576,
+      "dx": 0.40499384499538915
+    },
+    {
+      "geometry": "aligned",
+      "input": "sino_blur",
+      "n": 100,
+      "psnr": 10.524382051873534,
+      "ssim": 0.2910767889022827,
+      "centroid_px": 6.070298118834196,
+      "dy": -0.7073233847937902,
+      "dx": 0.49831964593822425
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+{
+  "plan": "per seed Step2UNet same A init and batches, 20 epochs AdamW lr .001 wd 0, MSE to low_01 on 800 train inputs only, last epoch, no selection",
+  "lock": "044115f7dde5ecc61b3e33d3ed1e3aac47b270ec5ce55bf19bc883c688e3c8eb",
+  "source": "c7b10702a5c04538eaf421e11c908ac9a44d301205aeb09a29e9f6f62d84eaba"
+}

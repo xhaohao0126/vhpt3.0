@@ -1,0 +1,24 @@
+{
+  "qc": "36b945b8a52f7f70e843b06de5e774c5219acec6fa8492683cc5f62a3ae414d9",
+  "script": "9f92d7b56a66ae4a4d7450e83e3b708e13511874f3f204bea5da126ed459b081",
+  "primary": "ID mean paired B - A FBP SSIM",
+  "secondary": [
+    "OOD SSIM",
+    "PSNR",
+    "sinogram MSE"
+  ],
+  "seeds": [
+    20260622,
+    20260623,
+    20260624
+  ],
+  "arms": {
+    "A": 0.0,
+    "B": 0.01
+  },
+  "weights": "last_model.pt",
+  "bootstrap_samples": 10000,
+  "bootstrap_unit": "case averaged over seeds",
+  "bootstrap_seed": 20260622,
+  "evaluation_data": "historical test_ID and test_OOD"
+}

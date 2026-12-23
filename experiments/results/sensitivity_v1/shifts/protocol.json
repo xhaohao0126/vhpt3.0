@@ -1,0 +1,15 @@
+{
+  "seed": 20261215,
+  "ratios": {
+    "detector": 1.8,
+    "angle": 1.8,
+    "drift": 2.0,
+    "gaussian": 2.5,
+    "peak": 0.25
+  },
+  "n_shapes": 200,
+  "primary_inputs": 400,
+  "extra_inputs": 1000,
+  "script": "5eb0123658a42754f5637057e936c52430fd4933f47eae01fa57a7bee47674bd",
+  "cases": "5d3ecc548de9ae45e4c1c0a23cf34c62c15f489991d329c5c979f7af190a1f94"
+}

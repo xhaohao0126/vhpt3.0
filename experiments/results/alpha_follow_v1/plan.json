@@ -1,0 +1,15 @@
+{
+  "seeds": [
+    20260622,
+    20260623,
+    20260624
+  ],
+  "split": "val",
+  "primary": 0.1,
+  "secondary": 0.2,
+  "full": 0.5339107513427734,
+  "high": 0.4700794219970703,
+  "weights": "2c56b2f3c51b650e107ee37a9d5104676cc2d0da372f6bccca4e9bdf2106026e",
+  "source": "d9c2ab0576d7e5e420bf2261e153686d35a564ab986eda07d189c7073b8b49cf",
+  "tv_steps": 320
+}
